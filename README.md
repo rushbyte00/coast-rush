@@ -29,7 +29,7 @@ The game ships as a native Windows desktop app (Electron) and also runs in any m
 
 ![Coast Rush gameplay preview — solo boost, split-screen duel and classic mode](media/CoastRush-Gameplay.gif)
 
-[▶ Watch the full 62-second gameplay video](media/CoastRush-Gameplay.webm) — a complete tour through the menu, solo run with N₂O boost and camera swap, split-screen Duel and the overhead Classic mode. `1280×720` VP9 WebM.
+[▶ Watch the full 60-second gameplay video](media/CoastRush-Gameplay.webm) — a complete tour through the menu, solo run with N₂O boost and camera swap, split-screen Duel and the overhead Classic mode, with full game audio. `1920×1080` VP9 WebM with Opus audio.
 
 ## Screenshots
 
