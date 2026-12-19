@@ -25,6 +25,12 @@
 
 The game ships as a native Windows desktop app (Electron) and also runs in any modern browser via Vite.
 
+## Gameplay video
+
+[![Watch the Coast Rush gameplay video](screenshots/03-solo.png)](media/CoastRush-Gameplay.webm)
+
+[▶ Watch the 62-second gameplay video](media/CoastRush-Gameplay.webm) — a full tour through the menu, solo run with N₂O boost and camera swap, split-screen Duel and the overhead Classic mode. `1280×720` VP9 WebM.
+
 ## Screenshots
 
 | Menu | Solo sprint |
@@ -117,6 +123,7 @@ To build it locally you need [Inno Setup 6](https://jrsoftware.org/isinfo.php); 
 coast-rush/
 ├─ electron/            Electron main process
 ├─ installer/           Inno Setup script + wizard artwork
+├─ media/               Recorded gameplay video
 ├─ public/              Logo, favicon, icons, web manifest
 ├─ screenshots/         Gameplay screenshots used in this README
 ├─ scripts/             Installer build helper
