@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 120" role="img" aria-label="Coast Rush — Pacific Highway">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12394b"/>
+      <stop offset="1" stop-color="#06141f"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8ff8c"/>
+      <stop offset=".55" stop-color="#dbff41"/>
+      <stop offset="1" stop-color="#ff8a3d"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#63f2e4"/>
+      <stop offset="1" stop-color="#079fc5"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".22"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="badge">
+      <rect x="4" y="12" width="96" height="96" rx="27"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#badge)">
+    <rect x="4" y="12" width="96" height="96" fill="url(#sky)"/>
+    <circle cx="52" cy="60" r="26" fill="url(#sun)"/>
+    <path d="M4 68c13-8 25-8 38 0s25 8 38 0 19-6 26-3v52H4Z" fill="url(#sea)"/>
+    <path d="M4 80c14-7 26-7 40 0s26 7 40 0 18-5 24-3" fill="none" stroke="#b9fff5" stroke-opacity=".5" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M42 116c26-14 6-25 8-38 1-8 5-13 4-22" fill="none" stroke="#0b1924" stroke-width="15" stroke-linecap="round"/>
+    <path d="M42 116c26-14 6-25 8-38 1-8 5-13 4-22" fill="none" stroke="#dbff41" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="7 8"/>
+    <rect x="4" y="12" width="96" height="54" fill="url(#gloss)"/>
+  </g>
+  <rect x="4" y="12" width="96" height="96" rx="27" fill="none" stroke="#ffffff" stroke-opacity=".16" stroke-width="1.5"/>
+
+  <g transform="translate(122 0) skewX(-8)">
+    <text x="0" y="79" font-family="'Arial Black', Arial, sans-serif" font-size="58" font-weight="900" letter-spacing="-2.5" fill="#ffffff">COAST</text>
+    <text x="236" y="79" font-family="'Arial Black', Arial, sans-serif" font-size="58" font-weight="900" letter-spacing="-2.5" fill="#dbff41">RUSH</text>
+    <text x="3" y="100" font-family="Consolas, 'Courier New', monospace" font-size="12.5" font-weight="700" letter-spacing="4.6" fill="#8fd8d2">PACIFIC HIGHWAY &#183; 2.4 KM</text>
+  </g>
+</svg>
